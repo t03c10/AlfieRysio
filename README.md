@@ -1,4 +1,4 @@
-# Desktop Cats
+# Desktop Cats AlfieRysio
 
 Two pixel cats (brown tabby & silver tabby) living on your Windows desktop.
 
